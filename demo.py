@@ -1,3 +1,7 @@
-def print_hello_world():
-    print("Hello World!")
-print_hello_world()
+def heaving():
+    print("heaving")
+    print("heaving")
+    print("heaving")
+    print("heaving")
+    print("heaving")
+heaving()
